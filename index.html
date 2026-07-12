@@ -10,6 +10,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Handlee&display=swap" rel="stylesheet">
     <title>Seven Seas Spa</title>
     <style>
+         /* Apply the Handlee font to all headings */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Handlee', cursive;
+        }
         .navbar-custom {
             color: #3B2F2F;
         }
@@ -21,6 +25,12 @@
         .navbar-custom .nav-link.active {
             font-weight: bold;
         }
+        /* Make the navbar sticky */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
 
          .hero {
             background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/hero.png');
@@ -30,14 +40,21 @@
             color: #FFEBD4;
             padding: 8rem 0;
         }
-
-        .hero-section h1 {
-            font-family: 'Handlee', cursive;
+         body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
         }
 
-        .btn {
-            color: #3B2F2F;
+        /* 
+        This CSS rule adds padding to the left and right of the body and main elements. 
+        This ensures that the content is not right up against the viewport on small screens.
+        */
+        main {
+            margin: 2rem 0;
         }
+
+        
          /* Style the footer */
         .footer {
             margin-top: auto;
@@ -47,6 +64,14 @@
     
         .footer i.bi {
             color: #FFEBD4;
+        }
+
+         /* Highlight the active nav link */
+        .nav-item.active .nav-link {
+            color: #000000;
+            /* Change to the color you want */
+            font-weight: bolder;
+            /* Makes the text bold */
         }
 
          /* Style the service cards */
